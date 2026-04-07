@@ -1,0 +1,32 @@
+{
+  "name": "todo-microservice",
+  "version": "1.0.0",
+  "description": "Introduction to Microservice",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --testPathPatterns=tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaye-lamine/todo-microservice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gaye-lamine/todo-microservice/issues"
+  },
+  "homepage": "https://github.com/gaye-lamine/todo-microservice#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2"
+  }
+}
